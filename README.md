@@ -255,8 +255,7 @@ Topics to reinforce:
 
 **Personal Finance App** — a separate application repository that applies Java, software design, Spring Boot, PostgreSQL, Angular, testing, and CI/CD progressively.
 
-<!-- Replace the following placeholder with the actual repository URL, then uncomment the link.
-[View Personal Finance App](PASTE_PERSONAL_FINANCE_REPOSITORY_URL_HERE)
+[View Personal Finance App](https://github.com/gabrielariver/personal-finance-manager)
 -->
 
 ## Project Status
